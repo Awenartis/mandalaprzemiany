@@ -2496,7 +2496,7 @@ export default function MandalaApp() {
     }
   };
 
-  const zmienPoziom = (id,lvl) => setPostacie(prev=>{
+  const zmienPoziom = (id: string,lvl: number) => setPostacie(prev=>{
     const nowe=prev.map(p=>p.id===id?{...p,poziom:lvl}:p);
     savePostacie(nowe); return nowe;
   });
